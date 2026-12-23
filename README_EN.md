@@ -2,7 +2,7 @@
     <img width="75" src="/FCL/src/main/res/drawable/img_app.png"></img>
 </div>
 
-<h1 align="center">Fold Craft Launcher</h1>
+<h1 align="center">FURY CLIENT</h1>
 
 <div align="center">
 
@@ -20,7 +20,7 @@
 [简体中文](./README.md) | English | [Русский язык](./README_RU.md)
 
 > ✨ **Project Introduction**  
-> 「Fold Craft Launcher」 is a Minecraft: Java Edition launcher for Android platforms developed by the FCL Team. Built upon the core functionalities of [HMCL](https://github.com/HMCL-dev/HMCL) and using the [Amethyst-Android](https://github.com/AngelAuraMC/Amethyst-Android) backend, it enables users to enjoy Java Edition MC on mobile devices, supporting mod loading and operation across all versions.
+> FURY CLIENT is an independent Android community rebrand based on [Fold Craft Launcher](https://github.com/FCL-Team/FoldCraftLauncher). It keeps the upstream launcher functionality and credits the original authors and bundled projects. FURY CLIENT is not affiliated with or endorsed by the FCL Team.
 
 ---
 
@@ -52,6 +52,8 @@
 ---
 
 ## 📜 License
+
+FURY CLIENT is based on the upstream Fold Craft Launcher project. This repository retains the upstream GPL-3.0 license and third-party notices. Please preserve all required source and license notices when redistributing modified builds.
 
 This project is licensed under **[GPL-3.0 License](https://www.gnu.org/licenses/gpl-3.0.html)**
 
